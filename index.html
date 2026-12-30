@@ -47,7 +47,7 @@
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности Ignis Player</h1>
-<p class="date">Обновлено 29 декабря 2026 года</p>
+<p class="date">Обновлено 30 декабря 2026 года</p>
 
 <p class="lead">Ignis Player помогает изучать язык по фильмам и сериалам. Аккаунт не нужен. Карточки и история занятий хранятся на телефоне. В версии для RuStore есть реклама Яндекса и VK. В версии для Google Play рекламы нет.</p>
 
@@ -62,7 +62,7 @@
 <p>Данные приложения хранятся на телефоне до удаления отдельных записей, очистки данных в настройках Android или удаления приложения. Исходные видео, резервные копии, выгруженные файлы и таблицы на Google Диске останутся. Удалить их можно там, где вы их сохранили.</p>
 
 <h2>Что уходит в интернет</h2>
-<p>Когда вы пользуетесь онлайн-функциями, приложение отправляет запросы напрямую в выбранные сервисы. В версии для RuStore приложение также проверяет обновления и может предложить оценить его. После вашего разрешения рекламные сети могут получать данные автоматически.</p>
+<p>Когда вы пользуетесь онлайн-функциями, приложение отправляет запросы напрямую в выбранные сервисы. В версии для RuStore приложение также проверяет обновления и может предложить оценить его. После приветствия рекламные сервисы могут получать технические данные автоматически.</p>
 <p>Встроенный словарь «Ignis» работает без интернета: слова, которые вы в нём открываете, никуда не отправляются.</p>
 <ul>
   <li><strong>ИИ-провайдеры.</strong> Когда вы просите ИИ заполнить карточку или объяснить слово, приложение отправляет провайдеру, которого вы подключили в разделе «ИИ-провайдеры», само слово, предложение из субтитров, ваши изучаемый и родной языки и текст запроса. Это может быть Google Gemini, OpenRouter, DeepSeek, GenAPI, Polza AI, GPTunneL или сервер, адрес которого вы указали сами. Если вы указали ключ API, приложение передаёт его вместе с запросом. Когда вы выбираете «Локальный ИИ», Ignis Player передаёт запрос приложению на этом же устройстве. Дальнейшая обработка данных зависит от этого приложения.</li>
@@ -105,9 +105,10 @@
 </ul>
 
 <h2>Реклама в версии для RuStore</h2>
-<p>Если вы разрешили показ рекламы, Yandex Mobile Ads SDK загружает баннеры для «Словаря», «Повторения» и «Прогресса». После выхода из плеера или завершения занятия может появиться полноэкранное объявление. Его выбирает Медиация Яндекса из предложений Яндекса и VK (myTarget). Для паузы в занятиях можно посмотреть ролик Яндекса. Объявления могут загружаться заранее, даже если вы их не увидите.</p>
-<p>Вы можете отказаться от рекламы при первом запуске или выключить «Показывать рекламу» в настройках, в разделе «О приложении». Тогда Player перестанет запрашивать объявления и позволит поставить обучение на паузу без ролика. Выбор хранится на телефоне. Отключение не удаляет данные, которые сети уже получили.</p>
-<p>Для подбора рекламы, подсчёта показов и переходов и защиты от накруток сети могут получать IP-адрес, рекламный идентификатор Android и другие идентификаторы устройства, сведения о телефоне, системе, приложении и взаимодействии с рекламой. По IP-адресу можно примерно определить регион. Приложение отключает передачу геолокации через рекламные модули и не сообщает им, что вы согласились на персонализацию.</p>
+<p>При первом запуске Player показывает приветствие. Кнопка «Продолжить» закрывает его и запускает рекламные модули. На телефоне сохраняется отметка, чтобы больше не показывать приветствие. Нажатие кнопки не означает согласия на обработку персональных данных для персонализации рекламы. Player всегда сообщает Яндексу и VK, что такого согласия нет.</p>
+<p>Yandex Mobile Ads SDK загружает баннеры для «Словаря», «Повторения» и «Прогресса». После выхода из плеера или завершения занятия может появиться полноэкранное объявление. Его выбирает Медиация Яндекса из предложений Яндекса и VK (myTarget). Для паузы в занятиях можно посмотреть ролик Яндекса. Объявления могут загружаться заранее, даже если вы их не увидите.</p>
+<p>Для загрузки объявлений, подсчёта показов и переходов и защиты от накруток рекламные сервисы могут получать IP-адрес, технические идентификаторы устройства и установки, сведения о телефоне, системе, приложении и взаимодействии с рекламой. По IP-адресу можно примерно определить регион. Player отключает передачу геолокации в рекламных модулях и не запрашивает разрешение Android на доступ к рекламному идентификатору.</p>
+<p>В состав рекламного модуля Яндекса входит AppMetrica. Приложение отключает в её настройках отправку статистики, отслеживание рекламных идентификаторов и геолокации. Сам рекламный модуль Яндекса может передавать технический идентификатор (UUID), модель телефона и версии Android и приложения ещё до первого показа рекламы.</p>
 <p>Ignis Player не передаёт рекламным сетям ваши видео, субтитры, карточки и ответы. На телефоне приложение проверяет, заполнена ли лампа рутины, и сохраняет время полноэкранных показов, чтобы ограничить их частоту. Разработчик видит статистику рекламы в кабинетах сетей.</p>
 <h2>Оценки и обновления в RuStore</h2>
 <p>Player проверяет наличие обновлений через RuStore Update SDK. Если вы согласитесь, RuStore скачает новую версию. После занятия Player может предложить оценить приложение через RuStore Review SDK. Число изученных карточек проверяется на телефоне. RuStore получает оценку и текст отзыва, если вы их отправите. Сведения о проверке обновлений и попытке запроса оценки сохраняются на телефоне, чтобы ограничить частоту предложений. Условия обработки данных и контакты для обращений указаны в <a href="https://www.rustore.ru/help/legal/privacy-policy-users">политике RuStore</a>.</p>
@@ -128,7 +129,7 @@
 
 <section id="en" lang="en">
 <h1>Ignis Player privacy policy</h1>
-<p class="date">Updated December 29, 2026</p>
+<p class="date">Updated December 30, 2026</p>
 
 <p class="lead">Ignis Player helps you learn a language through films and TV series. You don’t need an account. Your cards and study history stay on your phone. The RuStore version includes ads from Yandex and VK. The Google Play version is ad-free.</p>
 
@@ -143,7 +144,7 @@
 <p>App data stays on your phone until you delete individual items, clear the app's data in Android settings or uninstall the app. Original videos, backups, exported files and spreadsheets on Google Drive remain where you saved them. You can delete them there.</p>
 
 <h2>What goes online</h2>
-<p>When you use online features, the app sends requests directly to the services you choose. The RuStore version also checks for updates and may invite you to rate the app. If you allow ads, ad networks may receive data automatically.</p>
+<p>When you use online features, the app sends requests directly to the services you choose. The RuStore version also checks for updates and may invite you to rate the app. Ad services may receive technical data automatically after you dismiss the welcome screen.</p>
 <p>The built-in Ignis dictionary works offline: the words you look up in it are not sent anywhere.</p>
 <ul>
   <li><strong>AI providers.</strong> When you ask AI to fill in a card or explain a word, the app sends the word, the subtitle sentence, the language you're learning, your native language and the request text to the provider you connected under AI providers. That can be Google Gemini, OpenRouter, DeepSeek, GenAPI, Polza AI, GPTunneL, or a server whose address you entered yourself. If you enter an API key, the app sends it with the request. When you choose Local AI, Ignis Player sends the request to an app on the same device. That app determines how it processes the data.</li>
@@ -186,9 +187,10 @@
 </ul>
 
 <h2>Ads in the RuStore version</h2>
-<p>If you allow ads, Yandex Mobile Ads SDK loads banners for Dictionary, Repetition and Progress. After you leave the player or finish studying, you may see a fullscreen ad. Yandex Mediation selects it from offers by Yandex and VK (myTarget). You can watch a Yandex video ad to pause studying. Ads may load in advance even if you never see them.</p>
-<p>You can decline ads when you first open the app or turn off Show ads in Settings under About. Player then stops requesting ads and lets you pause without watching a video. Your choice stays on your phone. Turning ads off does not delete data the networks have already received.</p>
-<p>To select ads, measure impressions and clicks and prevent fraud, the networks may receive your IP address, Android advertising ID and other device identifiers, information about your phone, operating system and app, and how you interact with ads. An IP address may reveal your approximate region. The app disables location tracking in the ad software and does not signal consent to personalization.</p>
+<p>The first time you open Player, you’ll see a welcome screen. Tapping Continue closes it and starts the ad software. Player saves a flag on your phone so you won’t see the welcome screen again. Tapping Continue does not give consent to use personal data for ad personalization. Player always tells Yandex and VK that you haven’t given that consent.</p>
+<p>Yandex Mobile Ads SDK loads banners for Dictionary, Repetition and Progress. After you leave the player or finish studying, you may see a fullscreen ad. Yandex Mediation selects it from offers by Yandex and VK (myTarget). You can watch a Yandex video ad to pause studying. Ads may load in advance even if you never see them.</p>
+<p>To load ads, measure impressions and clicks and prevent fraud, ad services may receive your IP address, device and installation identifiers, information about your phone, operating system and app, and how you interact with ads. An IP address may reveal your approximate region. Player disables location tracking in the ad software and does not request the Android advertising ID permission.</p>
+<p>The Yandex ad software includes AppMetrica. Player turns off statistical reporting, advertising ID tracking and location tracking in AppMetrica. The Yandex ad software itself may send a technical identifier (UUID), your phone model and the Android and app versions before you see the first ad.</p>
 <p>Ignis Player does not send videos, subtitles, flashcards or answers to ad networks. It checks your routine lamp on your phone and stores fullscreen impression times locally to limit ad frequency. The developer can view ad statistics in the networks’ dashboards.</p>
 <h2>Ratings and updates in RuStore</h2>
 <p>Player checks for updates through RuStore Update SDK. If you agree, RuStore downloads the new version. After a session, Player may invite you to rate the app through RuStore Review SDK. It checks how many cards you have studied on your phone. RuStore receives your rating and review if you submit them. Player keeps the dates of update checks and review requests on your phone to limit how often it asks. See the <a href="https://www.rustore.ru/help/legal/privacy-policy-users">RuStore privacy policy</a> for details and contact information.</p>
