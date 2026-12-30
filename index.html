@@ -10,7 +10,7 @@
     --text: #1d1b19;
     --muted: #6b655f;
     --line: #e6e1db;
-    --accent: #e8681c;
+    --accent: #ad4207;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -27,7 +27,8 @@
     color: var(--text);
     font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; overflow-wrap: anywhere; }
+  [id] { scroll-margin-top: 16px; }
   nav { display: flex; gap: 16px; margin-bottom: 32px; }
   nav a { color: var(--accent); font-weight: 600; text-decoration: none; }
   h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; }
@@ -47,164 +48,120 @@
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности Ignis Player</h1>
-<p class="date">Обновлено 30 декабря 2026 года</p>
+<p class="date">Версия для RuStore · Обновлено 30 декабря 2026 года</p>
 
-<p class="lead">Ignis Player помогает изучать язык по фильмам и сериалам. Аккаунт не нужен. Карточки и история занятий хранятся на телефоне. В версии для RuStore есть реклама Яндекса и VK. В версии для Google Play рекламы нет.</p>
+<p class="lead">В Ignis Player вы сами выбираете видео для занятий. Регистрация не нужна. Карточки и история занятий хранятся на телефоне. Онлайн-словари, ИИ и Google Таблицы вы подключаете по желанию. После приветствия приложение автоматически запускает <a href="#ads-ru">рекламные модули</a> и проверяет обновления через RuStore.</p>
+<p><a href="#delete-ru">Как удалить данные</a> · <a href="#contact-ru">Написать разработчику</a></p>
 
 <h2>Что хранится на телефоне</h2>
-<ul>
-  <li>Список видео, которые вы открывали, и места, где вы остановились. Исходные видеофайлы остаются там, где вы их открыли. Если вы сохраняете отрывок файлом в карточке, приложение хранит его копию.</li>
-  <li>Субтитры, карточки, слова в «Словаре», расписание повторений и история ответов.</li>
-  <li>Изображения, аудио, видео и записи голоса, которые вы добавили в карточки.</li>
-  <li>Настройки и ключи ИИ-провайдеров. Ключи хранятся в зашифрованном виде с помощью системного хранилища ключей Android.</li>
-</ul>
-<p>Ignis Player не участвует в автоматическом резервном копировании Android. В разделе «Резервная копия» вы можете сохранить копию вручную или включить автоматическое сохранение в выбранную папку. Если это облачная папка, её сервис может загрузить файл в облако. Ключи ИИ-провайдеров в копию не попадают.</p>
-<p>Данные приложения хранятся на телефоне до удаления отдельных записей, очистки данных в настройках Android или удаления приложения. Исходные видео, резервные копии, выгруженные файлы и таблицы на Google Диске останутся. Удалить их можно там, где вы их сохранили.</p>
+<p>Приложение запоминает открытые видео, субтитры и место, где вы остановились. Когда вы добавляете отрывок в карточку, приложение сохраняет ссылку на исходное видео и время начала и конца отрывка.</p>
+<p>На телефоне хранятся слова, карточки с вложениями, история ответов, расписание повторений и настройки напоминаний. Если вы хотите записать своё произношение для карточки, приложение попросит доступ к микрофону.</p>
+<p>Приложение хранит настройки на телефоне. Ключи API оно шифрует с помощью системного хранилища ключей Android.</p>
 
-<h2>Что уходит в интернет</h2>
-<p>Когда вы пользуетесь онлайн-функциями, приложение отправляет запросы напрямую в выбранные сервисы. В версии для RuStore приложение также проверяет обновления и может предложить оценить его. После приветствия рекламные сервисы могут получать технические данные автоматически.</p>
-<p>Встроенный словарь «Ignis» работает без интернета: слова, которые вы в нём открываете, никуда не отправляются.</p>
-<ul>
-  <li><strong>ИИ-провайдеры.</strong> Когда вы просите ИИ заполнить карточку или объяснить слово, приложение отправляет провайдеру, которого вы подключили в разделе «ИИ-провайдеры», само слово, предложение из субтитров, ваши изучаемый и родной языки и текст запроса. Это может быть Google Gemini, OpenRouter, DeepSeek, GenAPI, Polza AI, GPTunneL или сервер, адрес которого вы указали сами. Если вы указали ключ API, приложение передаёт его вместе с запросом. Когда вы выбираете «Локальный ИИ», Ignis Player передаёт запрос приложению на этом же устройстве. Дальнейшая обработка данных зависит от этого приложения.</li>
-  <li><strong>Онлайн-озвучка.</strong> Если вы выбрали голос Google Gemini или ElevenLabs, текст для озвучки уходит в этот сервис. Если включено сохранение озвучки, приложение может отправлять текст полей автоматически при сохранении карточки. Системную озвучку выполняет синтезатор речи, установленный на телефоне.</li>
-  <li><strong>Онлайн-словари и сайты.</strong> Когда вы открываете слово в онлайн-словаре или поиске (например, Reverso Context, Collins, WooordHunt, Мультитран, Cambridge Dictionary, Oxford, поиск Яндекса или Google, ChatGPT, YouGlish, PlayPhrase, Yarn или в словаре, который добавили сами), этот сайт получает слово, а иногда и предложение с ним. В ChatGPT слово и предложение попадают в поле вопроса, а отправляете вопрос вы сами. Если адрес словаря начинается с HTTP, запрос передаётся без шифрования. Сайт может сохранять cookie и данные входа. Если вы открываете словарь в браузере, этими данными управляет браузер. Стереть их можно в настройках, в разделе «Словари» → «Данные сайтов».</li>
-  <li><strong>Другие приложения.</strong> Если вы переводите слово в другом приложении, например в Google Переводчике, приложение передаёт ему это слово. Дальше его обрабатывает то приложение по своим правилам.</li>
-  <li><strong>Видео по ссылке.</strong> Когда вы открываете ссылку на видео, приложение запрашивает видео и доступные субтитры у сайта, который их раздаёт. Сайт видит ваш IP-адрес. Адреса, начинающиеся с HTTP, используют незашифрованное соединение.</li>
-  <li><strong>Пример видео.</strong> Если на пустом экране «Медиа» нажать «Скачать пример», приложение скачает мультфильм с GitHub. GitHub при этом видит ваш IP-адрес, как при любом скачивании файла. Видео сохраняется на телефоне и дальше работает без интернета.</li>
-</ul>
+<h2 id="delete-ru">Резервные копии и удаление данных</h2>
+<p>В разделе «Резервная копия» вы можете сохранить копию вручную или включить автоматическое копирование. Перед восстановлением приложение также сохраняет текущие данные в выбранную папку.</p>
+<p>Резервные копии не зашифрованы, поэтому никому их не передавайте. Ключи API в копии не входят.</p>
+<p>Приложение оставляет семь последних автоматических копий и три копии, созданные перед восстановлением. Копии, сделанные вручную, вы удаляете сами.</p>
+<p>Данные хранятся на телефоне, пока вы их не удалите. Можно удалить отдельные карточки, очистить все данные Ignis Player в настройках Android или удалить приложение. Исходные видео, резервные копии, экспортированные файлы и таблицы на Google Диске удаляются отдельно там, где вы их сохранили.</p>
+
+<h2>Словари, ИИ и озвучивание</h2>
+<p>Встроенный словарь Ignis работает без интернета. Онлайн-словарь или поисковик получает слово, а иногда и предложение с ним. Например, ChatGPT получает текст вопроса в адресе страницы уже при её открытии.</p>
+<p>Сайты могут сохранять файлы cookie и сведения о входе. В приложении их можно удалить в разделе «Словари» → «Данные сайтов». Для страниц, открытых во внешнем браузере, используйте настройки браузера.</p>
+<p><strong>ИИ.</strong> Когда вы просите объяснить слово или заполнить карточки, запрос получает выбранный вами ИИ-провайдер, например DeepSeek. Если вы указали для него ключ API, Ignis Player отправляет ключ этому же провайдеру вместе с запросом.</p>
+<p>В запрос входят слово, контекст, изучаемый и родной языки. Для заполнения карточек приложение также может отправить названия источников, типы карточек, названия полей, уже введённый текст, ссылки и ваши инструкции.</p>
+<p>При выборе «Локального ИИ» запрос получает приложение на этом же телефоне. Дальнейшая обработка зависит от него.</p>
+<p><strong>Озвучивание.</strong> Текст получает синтезатор речи, который вы выбрали на телефоне. Если вы включили «Сохранять озвучку карточек», приложение передаёт ему текст полей заранее при создании карточек и во время занятий. Некоторые синтезаторы отправляют текст на свои серверы.</p>
+
+<h2>Видео из интернета</h2>
+<p>Когда вы открываете видео по ссылке, приложение запрашивает у сайта видео и доступные субтитры. Пример видео скачивается с GitHub по вашей команде. Сервисы видят ваш IP-адрес. Если ссылка на видео или словарь начинается с <code>http://</code>, соединение не зашифровано.</p>
 
 <h2>Google Таблицы</h2>
-<p>Если вы подключите аккаунт Google, Ignis Player запросит доступ к файлам, с которыми вы разрешили ему работать. В текущей комнате приложение сохранит адрес почты и идентификатор аккаунта, сведения о выбранной папке и таблице. Это нужно, чтобы обновлять нужную таблицу от вашего имени. Для запросов к Google Диску и Google Таблицам приложение использует токен доступа Google.</p>
-<p>В таблицу попадают слова, переводы, примеры, названия источников, теги и другие текстовые поля карточек, данные об ответах, статистика и планы занятий. Если включить «Обновлять автоматически», приложение отправит изменения после занятия или изменения словаря, в том числе в фоне. Пользователи с доступом к общей таблице или папке смогут прочитать эти данные.</p>
-<p>Чтобы остановить выгрузку и удалить сведения о подключении из комнаты, нажмите «Отключить аккаунт» в разделе «Google Таблицы». Чтобы удалить таблицу, удалите её на Google Диске и очистите корзину. Отозвать доступ можно в настройках аккаунта Google. Google обрабатывает данные по своей <a href="https://policies.google.com/privacy?hl=ru">политике конфиденциальности</a>.</p>
+<p>При подключении вы выбираете аккаунт Google и разрешаете Ignis Player работать с нужными файлами. Приложение использует токен доступа Google, чтобы обновлять таблицу от вашего имени. Для каждой комнаты оно сохраняет на телефоне адрес почты, идентификатор пользователя Google Диска и сведения о папке и таблице.</p>
+<p>В таблицу попадают тексты всех карточек комнаты, в том числе из дополнительных полей. В ней также видны названия источников, теги, сведения об ответах, статистика и планы занятий. Эти данные увидят все, кому доступна таблица. Если включить «Обновлять автоматически», приложение сможет отправлять изменения в фоне.</p>
+<p>Нажмите «Отключить аккаунт» в разделе «Google Таблицы», чтобы остановить выгрузку и удалить сведения о подключении из комнаты. Доступ можно отозвать в настройках аккаунта Google. Чтобы удалить саму таблицу, переместите её в корзину Google Диска и удалите оттуда. Подробнее об обработке данных читайте в <a href="https://policies.google.com/privacy?hl=ru">политике Google</a>.</p>
 
-<h2>Связь с Ignis Reader</h2>
-<p>Если вы разрешите связь, Ignis Reader сможет получать лексику и типы карточек, изменять исключения из подсветки и добавлять карточки в Player. По отдельному запросу можно передать ссылки словарей, названия моделей и инструкции для ИИ. Ключи API остаются в Player. Обмен происходит на телефоне. После отключения связи сохранённые карточки остаются в Player.</p>
+<h2>Обмен с другими приложениями</h2>
+<p>При переводе в другом приложении оно получает выбранный текст. При отправке карточки в AnkiDroid вы передаёте ему поля и вложения карточки. Дальнейшая синхронизация зависит от настроек AnkiDroid.</p>
+<p>Если вы разрешили связь с Flama, расширение передаёт текст страниц и субтитров для подсветки слов и получает отметки о них. Для перевода, создания карточек и повторения оно может передать выделенный текст, контекст, название и адрес страницы, границы отрывка. Обмен идёт на телефоне. Отключить связь можно в настройках или через уведомление Ignis Player.</p>
 
-<h2>Микрофон</h2>
-<p>Приложение просит доступ к микрофону только для того, чтобы вы могли записать своё произношение в карточку. Запись идёт, только пока вы её ведёте. Запись хранится в карточке на телефоне. Вы можете передать её в AnkiDroid вместе с карточкой.</p>
+<h2 id="ads-ru">Реклама</h2>
+<p>В Ignis Player есть реклама Яндекса и VK. Для её показа приложение использует Yandex Mobile Ads SDK, Медиацию Яндекса и myTarget SDK.</p>
+<p>Для показа рекламы сети могут собирать технические данные, например IP-адрес, модель телефона и идентификатор установки приложения. Они также учитывают показы и нажатия на объявления для статистики и защиты от накруток.</p>
+<p>В рекламных модулях отключена передача геолокации, а во встроенной AppMetrica — отправка статистики.</p>
+<p>Яндекс может передавать данные компаниям своей группы и партнёрам для дальнейшей обработки. Сроки хранения зависят от цели обработки и требований закона. Подробнее об этом читайте в политиках <a href="https://yandex.ru/legal/confidential/ru/">Яндекса</a> и <a href="https://help.mail.ru/legal/terms/adsvk/privacy/">VK Рекламы</a>.</p>
 
-<h2>Уведомления</h2>
-<p>Если вы включите напоминания, приложение будет показывать их в выбранное время. Расписание напоминаний хранится на телефоне.</p>
+<h2>Обновления и отзывы в RuStore</h2>
+<p>Приложение проверяет наличие обновлений через RuStore и после занятия может предложить оставить отзыв. Если вы его отправите, RuStore получит оценку и текст отзыва. Подробнее об этом читайте в <a href="https://www.rustore.ru/help/legal/privacy-policy-users">политике RuStore</a>.</p>
 
-<h2>AnkiDroid</h2>
-<p>Когда вы отправляете карточку в AnkiDroid, Ignis передаёт её поля и связанные вложения в AnkiDroid на этом же устройстве. За дальнейшую синхронизацию карточек отвечает AnkiDroid.</p>
+<h2>Письма и отчёты об ошибках</h2>
+<p>После сбоя приложение сохраняет на телефоне время и описание ошибки, модель устройства, версии Android и Ignis Player. При следующем запуске вы можете отказаться от отправки или открыть отчёт в почтовом приложении и проверить текст перед отправкой. Когда вы закрываете это окно в Ignis Player, приложение удаляет свою копию отчёта.</p>
+<p>Если вы отправите письмо или отчёт, разработчик получит его через Gmail и увидит ваш адрес и вложения. Эти сведения нужны, чтобы ответить вам или разобраться в ошибке. Разработчик удаляет переписку и отчёты в течение 30 дней после решения вопроса или завершения проверки ошибки, если закон не требует другого срока.</p>
 
-<h2>Связь с Flama</h2>
-<p>Если вы включите «Связь с Flama» в настройках Ignis или по запросу из браузера и подтвердите подключение, расширение сможет передавать приложению текст страницы или субтитров для подсветки слов. Когда вы открываете словарь или создаёте карточку, Flama также может передать выбранный текст, контекст, название и адрес страницы и время отрывка. Ignis возвращает расширению отметки о словах. Обмен между Ignis и Flama идёт на этом же устройстве. Сохранённая карточка может содержать ссылку на страницу и время отрывка. Связь можно отключить в настройках или через уведомление Ignis.</p>
+<h2 id="contact-ru">Контакты</h2>
+<p>По вопросам о приложении и обработке данных пишите разработчику на <a href="mailto:ignisapps.contact@gmail.com">ignisapps.contact@gmail.com</a>.</p>
 
-<h2>Отчёты об ошибках и письма разработчику</h2>
-<p>Если приложение закроется с ошибкой, при следующем запуске оно предложит отправить отчёт по почте. В отчёте будут текст ошибки, версия приложения, модель телефона и версия Android. Письмо откроется в вашем почтовом приложении: вы увидите его целиком и сами решите, отправлять ли его. Так же устроена кнопка «Написать разработчику».</p>
-<p>Разработчик использует полученные письма только для того, чтобы ответить вам и исправить ошибки. Он не передаёт их третьим лицам. Если вы хотите, чтобы ваше письмо удалили, напишите об этом на тот же адрес.</p>
-
-<h2>Чего приложение не делает</h2>
-<ul>
-  <li>Не требует регистрации и номера телефона. Адрес почты нужен при подключении Google Таблиц или при переписке с разработчиком.</li>
-  <li>Не запрашивает доступ к геолокации телефона.</li>
-  <li>Не продаёт ваши данные.</li>
-</ul>
-
-<h2>Реклама в версии для RuStore</h2>
-<p>При первом запуске Player показывает приветствие. Кнопка «Продолжить» закрывает его и запускает рекламные модули. На телефоне сохраняется отметка, чтобы больше не показывать приветствие. Нажатие кнопки не означает согласия на обработку персональных данных для персонализации рекламы. Player всегда сообщает Яндексу и VK, что такого согласия нет.</p>
-<p>Yandex Mobile Ads SDK загружает баннеры для «Словаря», «Повторения» и «Прогресса». После выхода из плеера или завершения занятия может появиться полноэкранное объявление. Его выбирает Медиация Яндекса из предложений Яндекса и VK (myTarget). Для паузы в занятиях можно посмотреть ролик Яндекса. Объявления могут загружаться заранее, даже если вы их не увидите.</p>
-<p>Для загрузки объявлений, подсчёта показов и переходов и защиты от накруток рекламные сервисы могут получать IP-адрес, технические идентификаторы устройства и установки, сведения о телефоне, системе, приложении и взаимодействии с рекламой. По IP-адресу можно примерно определить регион. Player отключает передачу геолокации в рекламных модулях и не запрашивает разрешение Android на доступ к рекламному идентификатору.</p>
-<p>В состав рекламного модуля Яндекса входит AppMetrica. Приложение отключает в её настройках отправку статистики, отслеживание рекламных идентификаторов и геолокации. Сам рекламный модуль Яндекса может передавать технический идентификатор (UUID), модель телефона и версии Android и приложения ещё до первого показа рекламы.</p>
-<p>Ignis Player не передаёт рекламным сетям ваши видео, субтитры, карточки и ответы. На телефоне приложение проверяет, заполнена ли лампа рутины, и сохраняет время полноэкранных показов, чтобы ограничить их частоту. Разработчик видит статистику рекламы в кабинетах сетей.</p>
-<h2>Оценки и обновления в RuStore</h2>
-<p>Player проверяет наличие обновлений через RuStore Update SDK. Если вы согласитесь, RuStore скачает новую версию. После занятия Player может предложить оценить приложение через RuStore Review SDK. Число изученных карточек проверяется на телефоне. RuStore получает оценку и текст отзыва, если вы их отправите. Сведения о проверке обновлений и попытке запроса оценки сохраняются на телефоне, чтобы ограничить частоту предложений. Условия обработки данных и контакты для обращений указаны в <a href="https://www.rustore.ru/help/legal/privacy-policy-users">политике RuStore</a>.</p>
-<h2>Google Play</h2>
-<p>Когда вы устанавливаете приложение из Google Play, Google обрабатывает данные об установке по своей <a href="https://policies.google.com/privacy?hl=ru">политике конфиденциальности</a>.</p>
-
-<h2>Дети</h2>
-<p>Приложение не предназначено для детей младше 13 лет и не собирает их данные намеренно.</p>
-
-<h2>Изменения</h2>
-<p>Если в приложении появятся вход или другие функции, которые меняют обращение с данными, эта страница будет обновлена до выхода такой версии. Дата вверху страницы показывает, когда её меняли в последний раз.</p>
-
-<h2>Контакты</h2>
-<p>Вопросы о данных и приложении присылайте на <a href="mailto:ignisapps.contact@gmail.com">ignisapps.contact@gmail.com</a>.</p>
+<h2>Изменения политики</h2>
+<p>Если изменится порядок обработки данных, разработчик обновит эту страницу. Дата редакции указана в начале документа.</p>
 </section>
 
 <hr>
 
 <section id="en" lang="en">
 <h1>Ignis Player privacy policy</h1>
-<p class="date">Updated December 30, 2026</p>
+<p class="date">RuStore edition · Updated December 30, 2026</p>
 
-<p class="lead">Ignis Player helps you learn a language through films and TV series. You don’t need an account. Your cards and study history stay on your phone. The RuStore version includes ads from Yandex and VK. The Google Play version is ad-free.</p>
+<p class="lead">You choose which videos to study with in Ignis Player. You don’t need an account. The app stores your cards and study history on your phone. Online dictionaries, AI and Google Sheets are optional. After you dismiss the welcome screen, the app automatically starts the <a href="#ads-en">ad services</a> and checks for updates through RuStore.</p>
+<p><a href="#delete-en">Delete your data</a> · <a href="#contact-en">Contact the developer</a></p>
 
-<h2>What stays on your phone</h2>
-<ul>
-  <li>The list of videos you have opened and where you stopped watching. The original video files stay where you opened them. If you save a clip as a file in a card, the app stores a copy of the clip.</li>
-  <li>Subtitles, cards, words in your Dictionary, your review schedule and answer history.</li>
-  <li>Images, audio, videos, and voice recordings you add to cards.</li>
-  <li>Your settings and AI provider keys. Keys are encrypted with the Android Keystore.</li>
-</ul>
-<p>Ignis Player does not use Android's automatic backup. Under Backup, you can save a copy yourself or turn on automatic backups to a folder you choose. If you choose a cloud folder, its provider may upload the file. Backups exclude AI provider keys.</p>
-<p>App data stays on your phone until you delete individual items, clear the app's data in Android settings or uninstall the app. Original videos, backups, exported files and spreadsheets on Google Drive remain where you saved them. You can delete them there.</p>
+<h2>What the app stores on your phone</h2>
+<p>To help you pick up where you left off, the app remembers the videos you open, their subtitles and your playback position. When you add a clip to a card, the app saves a link to the original file and the start and end times.</p>
+<p>The app stores your vocabulary, cards and attachments, answer history, review schedule and reminder settings on your phone. It asks for microphone access so you can record your pronunciation and attach it to a card.</p>
+<p>The app keeps your settings on your phone and encrypts API keys using Android Keystore.</p>
 
-<h2>What goes online</h2>
-<p>When you use online features, the app sends requests directly to the services you choose. The RuStore version also checks for updates and may invite you to rate the app. Ad services may receive technical data automatically after you dismiss the welcome screen.</p>
-<p>The built-in Ignis dictionary works offline: the words you look up in it are not sent anywhere.</p>
-<ul>
-  <li><strong>AI providers.</strong> When you ask AI to fill in a card or explain a word, the app sends the word, the subtitle sentence, the language you're learning, your native language and the request text to the provider you connected under AI providers. That can be Google Gemini, OpenRouter, DeepSeek, GenAPI, Polza AI, GPTunneL, or a server whose address you entered yourself. If you enter an API key, the app sends it with the request. When you choose Local AI, Ignis Player sends the request to an app on the same device. That app determines how it processes the data.</li>
-  <li><strong>Online voices.</strong> If you choose a Google Gemini or ElevenLabs voice, the text to be read aloud is sent to that service. If you save audio for cards, the app may send field text automatically when you save a card. The system voice uses the speech engine installed on your phone.</li>
-  <li><strong>Online dictionaries and websites.</strong> When you look up a word in an online dictionary or search (such as Reverso Context, Collins, WooordHunt, Multitran, Cambridge Dictionary, Oxford, Yandex or Google search, ChatGPT, YouGlish, PlayPhrase, Yarn, or one you added yourself), that site receives the word and sometimes the sentence around it. In ChatGPT, the word and the sentence are placed in the message box, and you send the question yourself. If the dictionary address starts with HTTP, the request is unencrypted. The site may store cookies and sign-ins. If you open a dictionary in your browser, the browser manages that data. You can clear them in Settings, under Dictionaries → Site data.</li>
-  <li><strong>Other apps.</strong> If you translate a word in another app, such as Google Translate, the app passes the word to it. That app then handles it under its own terms.</li>
-  <li><strong>Video links.</strong> When you open a video link, the app requests the video and available subtitles from the service hosting them. That service sees your IP address. Links that begin with HTTP use an unencrypted connection.</li>
-  <li><strong>Sample video.</strong> If you tap Download sample on the empty Media screen, the app downloads a cartoon from GitHub. GitHub sees your IP address, as with any file download. The video is saved on your phone and then works offline.</li>
-</ul>
+<h2 id="delete-en">Backups and deleting your data</h2>
+<p>Under Backup, you can create a backup yourself or turn on automatic backups. Before restoring a backup, the app also saves your current data to the folder you chose.</p>
+<p>Backups are unencrypted, so keep them private. They don’t include your API keys.</p>
+<p>The app keeps the seven most recent automatic backups and the three most recent backups made before a restore. You decide when to delete manual backups.</p>
+<p>Data stays on your phone until you delete it. You can delete individual cards, clear Ignis Player’s data in Android settings or uninstall the app. Delete original videos, backups, exported files and Google Drive spreadsheets separately where you saved them.</p>
+
+<h2>Dictionaries, AI and text to speech</h2>
+<p>The built-in Ignis dictionary looks up words offline. When you open an online dictionary or search engine, the site receives the word and any sentence included in the query. For example, ChatGPT receives the question in the page URL as soon as you open the page.</p>
+<p>Sites may store cookies and sign-in information. To clear them in the app, go to Dictionaries → Site data. For pages you opened in a separate browser, use that browser’s settings.</p>
+<p><strong>AI.</strong> When you ask for a definition or help filling in cards, your chosen AI provider, such as DeepSeek, receives the request. If you’ve entered an API key for that provider, Ignis Player includes it in the request.</p>
+<p>The request includes the word, its context, the language you’re learning and your native language. To fill in cards, the app may also send source titles, card types, field names, existing field values, links and your instructions.</p>
+<p>When you select Local AI, an app on the same phone receives the request. That app determines how it handles the data.</p>
+<p><strong>Text to speech.</strong> The speech engine you choose on your phone receives the text. If you turn on Save card speech, Ignis Player sends field text to the engine in advance when you create cards and during study sessions. Some engines send text to their own servers.</p>
+
+<h2>Online videos</h2>
+<p>When you open a video link, the app requests the video and available subtitles from the host. If you download the sample video, it comes from GitHub. These services see your IP address. Video and dictionary links that start with <code>http://</code> use an unencrypted connection.</p>
 
 <h2>Google Sheets</h2>
-<p>If you connect a Google account, Ignis Player requests access to files you allow it to use. It saves your email address, account ID and details of the selected folder and spreadsheet in the current room so it can update the right file on your behalf. It uses a Google access token for requests to Google Drive and Google Sheets.</p>
-<p>The spreadsheet includes words, translations, examples, source titles, tags, other text fields from your cards, answer data, statistics and study plans. If you turn on automatic updates, the app sends changes after a session or a change to your dictionary, including in the background. Anyone with access to a shared spreadsheet or folder can read this data.</p>
-<p>To stop uploads and remove the connection details from the room, disconnect your account under Google Sheets. To delete the spreadsheet, remove it from Google Drive and empty the trash. You can revoke access in your Google account settings. Google handles data under its <a href="https://policies.google.com/privacy?hl=en">privacy policy</a>.</p>
+<p>When you connect Google Sheets, you choose a Google Account and grant Ignis Player access to the files it needs. The app uses a Google access token to update the spreadsheet on your behalf. For each room, it stores your email address, Google Drive user ID, folder and spreadsheet details on your phone.</p>
+<p>The spreadsheet includes text from all cards in the room, including custom fields, source titles, tags, answer history, statistics and study plans. Anyone with access to the spreadsheet can see this information. If you turn on Sync automatically, the app can upload changes in the background.</p>
+<p>Tap Disconnect account under Google Sheets to stop uploads and remove the connection details from that room. You can revoke access in your Google Account settings. To delete the spreadsheet, move it to the trash in Google Drive and delete it there. See <a href="https://policies.google.com/privacy?hl=en">Google’s privacy policy</a> for details.</p>
 
-<h2>Link with Ignis Reader</h2>
-<p>If you allow the link, Ignis Reader can receive vocabulary and card types, change which words are excluded from highlighting and add cards to Player. You can separately choose to share dictionary links, model names and AI instructions. API keys stay in Player. The apps exchange data on your phone. Cards saved in Player remain there after you disconnect.</p>
+<h2>Sharing with other apps</h2>
+<p>When you use another app to translate text, it receives the selection. Sending a card to AnkiDroid shares its fields and attachments. Your AnkiDroid settings control further syncing.</p>
+<p>If you approve a connection with Flama, the extension sends page text and subtitles to Ignis Player and receives information about which words to highlight. For lookups, cards and reviews, it can send selected text, context, the page title and URL, and clip start and end times. The apps exchange data on your phone. You can disconnect in settings or from the Ignis Player notification.</p>
 
-<h2>Microphone</h2>
-<p>The app asks for microphone access only so you can record your own pronunciation for a card. It records only while you are recording. The recording is stored in the card on your phone. You can send it to AnkiDroid with the card.</p>
+<h2 id="ads-en">Advertising</h2>
+<p>Ignis Player uses Yandex Mobile Ads SDK, Yandex Mediation and myTarget SDK to show ads from Yandex and VK.</p>
+<p>To show ads, the networks may collect technical data such as your IP address, phone model and app installation ID. They also track impressions and clicks to measure ad performance and prevent fraud.</p>
+<p>Ignis Player disables location sharing in the ad software and statistical reporting in AppMetrica.</p>
+<p>Yandex may share data with its group companies and partners for further processing. Retention periods depend on the purpose and legal requirements. For details, see the privacy policies of <a href="https://yandex.ru/legal/confidential/ru/">Yandex</a> and <a href="https://help.mail.ru/legal/terms/adsvk/privacy/">VK Ads</a> (in Russian).</p>
 
-<h2>Notifications</h2>
-<p>If you turn on reminders, the app shows them at the times you set. The reminder schedule is kept on your phone.</p>
+<h2>RuStore updates and reviews</h2>
+<p>The app checks for updates through RuStore and may ask for a review after a study session. RuStore receives your rating and review if you submit them. See <a href="https://www.rustore.ru/help/legal/privacy-policy-users">RuStore’s privacy policy</a> (in Russian) for details.</p>
 
-<h2>AnkiDroid</h2>
-<p>When you send a card to AnkiDroid, Ignis passes its fields and linked attachments to AnkiDroid on the same device. AnkiDroid handles any further syncing.</p>
+<h2>Emails and crash reports</h2>
+<p>After a crash, the app saves the time, technical error details, device model, Android version and Ignis Player version on your phone. The next time you open the app, you can decline or open the report in your email app, review it and send it. Ignis Player deletes its copy when the prompt closes.</p>
+<p>If you send an email or report, the developer receives it through Gmail along with your email address and attachments. The developer uses this information to reply or investigate the error and deletes the correspondence and reports within 30 days of resolving the issue or completing the investigation, unless the law requires a different period.</p>
 
-<h2>Link with Flama</h2>
-<p>If you turn on Link with Flama in Ignis settings or when prompted by your browser and approve the connection, the extension can send page text or subtitles to Ignis for word highlighting. When you open a dictionary or create a card, Flama can also send the selected text, its context, the page title and URL, and the clip timing. Ignis returns vocabulary marks to Flama. This exchange takes place on the same device. A saved card can include a link to the page and the clip timing. You can turn off the connection in Ignis settings or from its notification.</p>
+<h2 id="contact-en">Contact</h2>
+<p>For questions about the app or how it handles your data, email the developer at <a href="mailto:ignisapps.contact@gmail.com">ignisapps.contact@gmail.com</a>.</p>
 
-<h2>Crash reports and emails to the developer</h2>
-<p>If the app closes because of an error, it offers to email a report the next time you open it. The report contains the error text, the app version, your phone model and Android version. The email opens in your mail app, so you see all of it and decide whether to send it. The Write to the developer button works the same way.</p>
-<p>The developer uses these emails only to reply to you and fix bugs, and does not share them with anyone. If you want your email deleted, write to the same address.</p>
-
-<h2>What the app doesn't do</h2>
-<ul>
-  <li>It doesn't require registration or a phone number. Your email address is used when you connect Google Sheets or email the developer.</li>
-  <li>It doesn't request access to your phone’s location.</li>
-  <li>It doesn't sell your data.</li>
-</ul>
-
-<h2>Ads in the RuStore version</h2>
-<p>The first time you open Player, you’ll see a welcome screen. Tapping Continue closes it and starts the ad software. Player saves a flag on your phone so you won’t see the welcome screen again. Tapping Continue does not give consent to use personal data for ad personalization. Player always tells Yandex and VK that you haven’t given that consent.</p>
-<p>Yandex Mobile Ads SDK loads banners for Dictionary, Repetition and Progress. After you leave the player or finish studying, you may see a fullscreen ad. Yandex Mediation selects it from offers by Yandex and VK (myTarget). You can watch a Yandex video ad to pause studying. Ads may load in advance even if you never see them.</p>
-<p>To load ads, measure impressions and clicks and prevent fraud, ad services may receive your IP address, device and installation identifiers, information about your phone, operating system and app, and how you interact with ads. An IP address may reveal your approximate region. Player disables location tracking in the ad software and does not request the Android advertising ID permission.</p>
-<p>The Yandex ad software includes AppMetrica. Player turns off statistical reporting, advertising ID tracking and location tracking in AppMetrica. The Yandex ad software itself may send a technical identifier (UUID), your phone model and the Android and app versions before you see the first ad.</p>
-<p>Ignis Player does not send videos, subtitles, flashcards or answers to ad networks. It checks your routine lamp on your phone and stores fullscreen impression times locally to limit ad frequency. The developer can view ad statistics in the networks’ dashboards.</p>
-<h2>Ratings and updates in RuStore</h2>
-<p>Player checks for updates through RuStore Update SDK. If you agree, RuStore downloads the new version. After a session, Player may invite you to rate the app through RuStore Review SDK. It checks how many cards you have studied on your phone. RuStore receives your rating and review if you submit them. Player keeps the dates of update checks and review requests on your phone to limit how often it asks. See the <a href="https://www.rustore.ru/help/legal/privacy-policy-users">RuStore privacy policy</a> for details and contact information.</p>
-<h2>Google Play</h2>
-<p>When you install the app from Google Play, Google processes install data under its own <a href="https://policies.google.com/privacy?hl=en">privacy policy</a>.</p>
-
-<h2>Children</h2>
-<p>The app is not intended for children under 13 and does not knowingly collect their data.</p>
-
-<h2>Changes</h2>
-<p>If the app adds sign-in or other features that change how data is handled, this page will be updated before that version is released. The date at the top shows when it was last changed.</p>
-
-<h2>Contact</h2>
-<p>Send questions about your data or the app to <a href="mailto:ignisapps.contact@gmail.com">ignisapps.contact@gmail.com</a>.</p>
+<h2>Policy changes</h2>
+<p>If the way the app handles data changes, the developer will update this page and the date at the top.</p>
 </section>
 </main>
 </body>
